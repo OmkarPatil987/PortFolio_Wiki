@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omkar Patil - Wikipedia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Libre+Baskerville&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      color: #202122;
+      background-color: #f6f6f6;
+    }
+    .wiki-serif {
+      font-family: 'Georgia', 'Times New Roman', Times, serif;
+    }
+    .wiki-content {
+      background-color: #ffffff;
+    }
+    .wiki-link {
+      color: #0645ad;
+      text-decoration: none;
+    }
+    .wiki-link:hover {
+      text-decoration: underline;
+    }
+    .wiki-link:visited {
+      color: #0b0080;
+    }
+    .wiki-border {
+      border: 1px solid #a2a9b1;
+    }
+    .wiki-bg-gray {
+      background-color: #f8f9fa;
+    }
+    .wiki-section-border {
+      border-bottom: 1px solid #a2a9b1;
+    }
+    h1 { font-size: 1.8em; margin-top: 0; padding-top: 0; }
+    h2 { font-size: 1.5em; margin-bottom: 0.25em; border-bottom: 1px solid #a2a9b1; }
+    h3 { font-size: 1.2em; font-weight: bold; }
+    
+    section {
+      scroll-margin-top: 60px;
+    }
+
+    pre, code {
+      background-color: #f6f6f6;
+      border: 1px solid #a2a9b1;
+      padding: 0.2em 0.4em;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 13px;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      z-index: 100;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="m-0 p-0">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
